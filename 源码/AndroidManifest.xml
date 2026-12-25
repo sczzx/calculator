@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.calculator"
+    android:versionCode="20"
+    android:versionName="3.5">
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+
+    <!-- 唯一权限：调节报数音量与扬声器外放（免提最大响度），不联网 -->\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n\n    <!-- 语音报数：让系统语音合成服务可见 -->
+    <queries>
+        <package android:name="com.samsung.SMT" />
+        <package android:name="com.google.android.tts" />
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".PrivacyActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity-alias
+            android:name=".AliasSun"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_sun"
+            android:roundIcon="@mipmap/ic_sun"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".AliasRice"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_rice"
+            android:roundIcon="@mipmap/ic_rice"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".AliasTaiji"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_taiji"
+            android:roundIcon="@mipmap/ic_taiji"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".AliasAbacus"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_abacus"
+            android:roundIcon="@mipmap/ic_abacus"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".AliasGold"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_gold"
+            android:roundIcon="@mipmap/ic_gold"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".AliasFish"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_fish"
+            android:roundIcon="@mipmap/ic_fish"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+    </application>
+</manifest>
