@@ -1,6 +1,20 @@
 # 计算器 Calculator
 
-当前公开源码对应安卓版 **3.5**（versionCode 20）。Current public source: Android **3.5** (versionCode 20).<br><br>**中文介绍**：原生安卓计算器，大按键护眼、语音报数可开关、历史记录两层存档 100 条、完全离线无广告不收集数据、约 394KB 老手机流畅、双重算法核对。欢迎大佬修改优化。<br><br>**English Introduction**: A native Android calculator with large eye-friendly keys, optional voice readout, two-layer history (100 saved entries), fully offline with no ads and no data collection, about 394KB and smooth on old phones, with dual-algorithm verification. Welcome to modify & improve / Contributions welcome.<br><br><h2>📑 目录 Table of Contents</h2><ul><li>✨ 为什么用它 Why Use It</li><li>🧮 功能 Features</li><li>📥 安卓下载 Android Download</li><li>🍎 苹果 iPhone / iPad 网页版 Apple Web Version</li><li>📝 说明 Notes / 🔒 隐私政策与免责声明 Privacy Policy & Disclaimer</li><li>🗂️ 源码结构 Source Layout</li><li>🔨 构建 Build</li><li>📝 版本记录 Changelog</li><li>🤝 欢迎大佬修改优化 Welcome to Modify & Improve / Contributions Welcome</li><li>📄 许可证 License</li><li>⚠️ 免责声明 Disclaimer
+大按键护眼、语音报数、双层历史记录的离线计算器 — 安卓 APK + 苹果网页版 / A large-key, eye-friendly offline calculator with voice readout and two-layer history — Android APK + iPhone web version.
+
+[![Version](https://img.shields.io/badge/Version-v3.5-blue)](https://github.com/sczzx/calculator/releases/tag/v3.5) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE) ![Platform](https://img.shields.io/badge/Platform-Android%20APK%20%7C%20iPhone%20Web-lightgrey) ![Size](https://img.shields.io/badge/Size-~394%20KB-orange) ![Offline](https://img.shields.io/badge/Offline-No%20Ads-brightgreen)
+
+## 🚀 快速开始 Quick Start
+
+| 🤖 安卓 Android | 🍎 苹果 iPhone / iPad |
+|---|---|
+| [👉 下载安装包 Download APK](https://github.com/sczzx/calculator/releases/download/v3.5/calculator-v3.5.apk) | [👉 打开网页版 Open Web Version](https://muse.ai/s/ji-suan-qi-ut7xfgxkxkxpvxsxy/a0uCLSXe0L0_Ci4N1jEHhMqGmevJNxAU3tngaVEstnk) |
+| 离线安装，约 394 KB / Offline install, ~394 KB | Safari 打开，添加到主屏幕 / Open in Safari, Add to Home Screen |
+
+小白请看下面对应平台的详细 5 步操作（安卓 / 苹果分开）。/ Beginners: see the detailed 5-step instructions for your platform below (Android and Apple are separate).
+
+
+当前公开源码对应安卓版 **3.5**（versionCode 20）。Current public source: Android **3.5** (versionCode 20).<br><br>**中文介绍**：原生安卓计算器，大按键护眼、语音报数可开关、历史记录两层存档 100 条、完全离线无广告不收集数据、约 394KB 老手机流畅、双重算法核对。欢迎大佬修改优化。<br><br>**English Introduction**: A native Android calculator with large eye-friendly keys, optional voice readout, two-layer history (100 saved entries), fully offline with no ads and no data collection, about 394KB and smooth on old phones, with dual-algorithm verification. Welcome to modify & improve / Contributions welcome.<br><br><h2>📑 目录 Table of Contents</h2><ul><li>🚀 快速开始 Quick Start</li><li>✨ 为什么用它 Why Use It</li><li>🧮 功能 Features</li><li>🤖 安卓 Android 安装包 APK</li><li>🍎 苹果 iPhone / iPad 网页版 Apple Web Version</li><li>📝 说明 Notes / 🔒 隐私政策与免责声明 Privacy Policy & Disclaimer</li><li>🗂️ 源码结构 Source Layout</li><li>🔨 构建 Build</li><li>📝 版本记录 Changelog</li><li>🤝 欢迎大佬修改优化 Welcome to Modify & Improve / Contributions Welcome</li><li>📄 许可证 License</li><li>⚠️ 免责声明 Disclaimer
 
 一个原生安卓计算器（Java 单 Activity + 独立计算引擎），为长辈和日常记账场景设计：
 大按键、护眼配色、语音报数、历史记录分色显示。完全离线、**无联网、无广告**，只申请一个声音调节权限
@@ -85,9 +99,29 @@ java -cp /tmp/calc-test com.example.calculator.LogicTest
 MIT License，见 [LICENSE](LICENSE)（可自行更换）。
 
 
-## 📥 安卓下载 Android Download
+## 🤖 安卓 Android 安装包 APK
 
-安卓 Android 用户：到本仓库 Releases 下载 计算器.apk 直接安装。
+安卓手机直接下载安装包，装好就能离线用，不用联网、不用注册。安装包很小，只有约 394 KB。
+*Android phones: download the install package directly. Once installed it works fully offline — no internet, no sign-up. The package is tiny, only about 394 KB.*
+
+**👉 点这里下载安卓安装包 Tap here to download the Android APK:** https://github.com/sczzx/calculator/releases/download/v3.5/calculator-v3.5.apk
+
+**小白一步一步操作：**
+*Step by step for beginners:*
+
+1. 点上面的下载链接，等它下载完（文件名 calculator-v3.5.apk）。
+   *Tap the download link above and wait for it to finish (file name: calculator-v3.5.apk).*
+2. 点下载好的文件，开始安装。
+   *Tap the downloaded file to start installing.*
+3. 如果手机弹出「未知来源 / 未知应用」提示，点「允许」或「仍然安装」——这是安卓对浏览器下载应用的正常提醒。
+   *If your phone shows an "unknown source / unknown apps" warning, tap "Allow" or "Install anyway" — this is Android's normal warning for apps downloaded from a browser.*
+4. 装好后回到桌面，点「计算器」图标就能算，断网也能用。
+   *After installing, go back to your home screen and tap the 计算器 icon to calculate — it works offline too.*
+5. 以后有新版本，下载新安装包直接覆盖安装就行，历史记录不会丢。
+   *For future versions, just download the new package and install over the old one — your history stays.*
+
+> 注意：安卓版是离线安装包；苹果版是网页链接，两者分开，安卓用户不用苹果链接，苹果用户不用下载 APK。
+> *Note: The Android version is an offline APK; the Apple version is a web link. They are separate — Android users don't need the Apple link, Apple users don't need the APK.*
 
 ### 🍎 苹果 iPhone / iPad 网页版 Apple Web Version
 
@@ -127,7 +161,10 @@ MIT License，见 [LICENSE](LICENSE)（可自行更换）。
 
 见根目录 构建安装包.sh。签名密钥与密码不要提交到仓库（见 .gitignore）。
 
-<h2>🤝 欢迎大佬修改优化（MIT 开源）Welcome to Modify & Improve / Contributions Welcome</h2><p><em>English: Contributions are welcome — feel free to fork, reverse-engineer, modify and improve. Please keep the MIT license and attribution.</em></p>
+<h2>🤝 欢迎大佬修改优化（MIT 开源）Welcome to Modify & Improve / Contributions Welcome</h2>
+
+👉 贡献指南 Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md)
+<p><em>English: Contributions are welcome — feel free to fork, reverse-engineer, modify and improve. Please keep the MIT license and attribution.</em></p>
 
 本项目 MIT 开源，欢迎 Fork、修改、优化（Welcome to fork, modify & improve / Contributions welcome）；请保留 LICENSE 协议。修改后版本由修改者自行负责（免责），原作者不对修改版的问题负责。
 
