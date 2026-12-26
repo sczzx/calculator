@@ -1,6 +1,6 @@
 # 计算器 Calculator
 
-当前公开源码对应安卓版 **3.5**（versionCode 20）。Current public source: Android **3.5** (versionCode 20).<br><br>**中文介绍**：原生安卓计算器，大按键护眼、语音报数可开关、历史记录两层存档 100 条、完全离线无广告不收集数据、约 394KB 老手机流畅、双重算法核对。欢迎大佬修改优化。<br><br>**English Introduction**: A native Android calculator with large eye-friendly keys, optional voice readout, two-layer history (100 saved entries), fully offline with no ads and no data collection, about 394KB and smooth on old phones, with dual-algorithm verification. Welcome to modify & improve / Contributions welcome.<br><br><h2>📑 目录 Table of Contents</h2><ul><li>✨ 为什么用它 Why Use It</li><li>🧮 功能 Features</li><li>📥 安卓下载 Android Download</li><li>🍎 苹果网页版 iPhone Web</li><li>📝 说明 Notes / 🔒 隐私政策与免责声明 Privacy Policy & Disclaimer</li><li>🗂️ 源码结构 Source Layout</li><li>🔨 构建 Build</li><li>📝 版本记录 Changelog</li><li>🤝 欢迎大佬修改优化 Welcome to Modify & Improve / Contributions Welcome</li><li>📄 许可证 License</li><li>⚠️ 免责声明 Disclaimer
+当前公开源码对应安卓版 **3.5**（versionCode 20）。Current public source: Android **3.5** (versionCode 20).<br><br>**中文介绍**：原生安卓计算器，大按键护眼、语音报数可开关、历史记录两层存档 100 条、完全离线无广告不收集数据、约 394KB 老手机流畅、双重算法核对。欢迎大佬修改优化。<br><br>**English Introduction**: A native Android calculator with large eye-friendly keys, optional voice readout, two-layer history (100 saved entries), fully offline with no ads and no data collection, about 394KB and smooth on old phones, with dual-algorithm verification. Welcome to modify & improve / Contributions welcome.<br><br><h2>📑 目录 Table of Contents</h2><ul><li>✨ 为什么用它 Why Use It</li><li>🧮 功能 Features</li><li>📥 安卓下载 Android Download</li><li>🍎 苹果 iPhone / iPad 网页版 Apple Web Version</li><li>📝 说明 Notes / 🔒 隐私政策与免责声明 Privacy Policy & Disclaimer</li><li>🗂️ 源码结构 Source Layout</li><li>🔨 构建 Build</li><li>📝 版本记录 Changelog</li><li>🤝 欢迎大佬修改优化 Welcome to Modify & Improve / Contributions Welcome</li><li>📄 许可证 License</li><li>⚠️ 免责声明 Disclaimer
 
 一个原生安卓计算器（Java 单 Activity + 独立计算引擎），为长辈和日常记账场景设计：
 大按键、护眼配色、语音报数、历史记录分色显示。完全离线、**无联网、无广告**，只申请一个声音调节权限
@@ -89,9 +89,33 @@ MIT License，见 [LICENSE](LICENSE)（可自行更换）。
 
 安卓 Android 用户：到本仓库 Releases 下载 计算器.apk 直接安装。
 
-## 🍎 苹果网页版 iPhone / iPad
+### 🍎 苹果 iPhone / iPad 网页版 Apple Web Version
 
-苹果 iPhone/iPad：苹果不允许像安卓那样直接装安装包，请用网页版，Safari 打开后分享→添加到主屏幕，当应用用。不要下载安卓 APK 到苹果设备。
+苹果手机没有安卓那样的安装包，用网页版就行，不用下载、不用注册。
+*Apple phones don't use install packages like Android. Just use the web version — no download, no sign-up.*
+
+**👉 打开计算器网页版 Open the web calculator:** https://muse.ai/s/ji-suan-qi-ut7xfgxkxkxpvxsxy/a0uCLSXe0L0_Ci4N1jEHhMqGmevJNxAU3tngaVEstnk
+
+**小白一步一步操作（把计算器放到手机桌面，像 App 一样用）：**
+*Step by step for beginners (put the calculator on your home screen, use it like an app):*
+
+1. 用苹果自带的 **Safari 浏览器** 打开上面的链接。
+   *Open the link above in Apple's built-in **Safari** browser.*
+2. 点屏幕最下面中间的 **分享按钮**（一个方框、上面有个向上的箭头 ⬆️）。
+   *Tap the **Share button** at the bottom center (a square with an arrow pointing up).*
+3. 在弹出的菜单里往下滑，找到并点 **「添加到主屏幕」**。
+   *Scroll down in the menu and tap **"Add to Home Screen"**.*
+4. 点右上角 **「添加」**。
+   *Tap **"Add"** in the top-right corner.*
+5. 回到手机桌面，就会看到一个 **计算器图标**，以后点它就能直接算，跟 App 一样。
+   *Go back to your home screen — you'll see a **calculator icon**. Tap it anytime to calculate, just like an app.*
+
+> 注意：网页版需要联网打开；安卓版是离线安装包，两者分开，苹果用户不用下载 APK，安卓用户不用这个链接。
+> *Note: The web version needs internet to open. The Android version is an offline APK. They are separate — Apple users don't need the APK, Android users don't need this link.*
+
+
+
+
 
 <h2>🗂️ 源码结构 Source Layout</h2><p><em>English: Main source files and what each one does are listed below.</em></p>
 
