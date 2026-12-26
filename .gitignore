@@ -1,0 +1,17 @@
+# 签名密钥与密码：绝不上传
+私有/
+*.jks
+*.keystore
+*签名密码*
+
+# 构建产物
+构建/
+*.apk
+*.aab
+*.dex
+*.class
+*.jar
+
+# 本地文件
+.DS_Store
+*.log
