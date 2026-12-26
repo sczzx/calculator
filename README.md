@@ -1,13 +1,13 @@
 # 计算器 Calculator
 
-当前公开源码对应安卓版 **3.5**（versionCode 20）。
+当前公开源码对应安卓版 **3.5**（versionCode 20）。Current public source: Android **3.5** (versionCode 20).<br><br>**中文介绍**：原生安卓计算器，大按键护眼、语音报数可开关、历史记录两层存档 100 条、完全离线无广告不收集数据、约 394KB 老手机流畅、双重算法核对。欢迎大佬修改优化。<br><br>**English Introduction**: A native Android calculator with large eye-friendly keys, optional voice readout, two-layer history (100 saved entries), fully offline with no ads and no data collection, about 394KB and smooth on old phones, with dual-algorithm verification. Welcome to modify & improve / Contributions welcome.<br><br><h2>📑 目录 Table of Contents</h2><ul><li>✨ 为什么用它 Why Use It</li><li>🧮 功能 Features</li><li>📥 安卓下载 Android Download</li><li>🍎 苹果网页版 iPhone Web</li><li>📝 说明 Notes / 🔒 隐私政策与免责声明 Privacy Policy & Disclaimer</li><li>🗂️ 源码结构 Source Layout</li><li>🔨 构建 Build</li><li>📝 版本记录 Changelog</li><li>🤝 欢迎大佬修改优化 Welcome to Modify & Improve / Contributions Welcome</li><li>📄 许可证 License</li><li>⚠️ 免责声明 Disclaimer
 
 一个原生安卓计算器（Java 单 Activity + 独立计算引擎），为长辈和日常记账场景设计：
 大按键、护眼配色、语音报数、历史记录分色显示。完全离线、**无联网、无广告**，只申请一个声音调节权限
 （`MODIFY_AUDIO_SETTINGS`，用于报数音量与扬声器外放，不能录音），
 数据只保存在本机。安卓 8.0（API 26）以上可安装。
 
-## ✨ 为什么用它 / 优点
+<h2>✨ 为什么用它 Why Use It / 优点 Highlights</h2><p><em>English: Two-layer history that is hard to lose, privacy-first and fully offline, tiny (~394KB), large eye-friendly keys, optional voice readout, dual-algorithm verification, and MIT open source — welcome to modify & improve.</em></p>
 
 - **历史记录两层，不怕丢**：显示屏纸带随算随看，展开存档保存 100 条，带编号和时间，可加备注、按编号跳转定位；清空只清显示屏，存档还在。
 - **隐私放心**：完全离线、无联网无广告、不收集数据；只申请一个声音调节权限，不能录音，数据只存本机。
@@ -15,9 +15,9 @@
 - **简洁好用**：大按键护眼，老人日常记账友好，打开就能算。
 - **语音报数，自由开关**：大声清晰，边算边听不易错；顶部一键开/关语音，音量可调到免提最大，关掉就安静算。
 - **结果可靠**：双重算法核对，一致才显示。
-- **开源可改**：MIT 开源，支持逆向修改优化，欢迎 Fork。
+- **开源可改**：MIT 开源，欢迎大佬逆向修改优化，欢迎 Fork。Welcome to modify & improve / Contributions welcome.
 
-## 功能
+<h2>🧮 功能 Features</h2><p><em>English: Basic and scientific operations, dual verification (recursive descent + Reverse Polish Notation), two-layer history with notes and jump-by-number, clear display, and optional voice readout.</em></p>
 
 - 四则运算、括号、百分、平方/立方、开根 √ / 立方根 ∛（先符号后数字）、次方、
   倒数、正负、Ans、00；科学面板：deg/rad、sin/cos/tan、π、1/2、2倍、3倍。
@@ -38,7 +38,7 @@
 - 设置自动保存：应用昵称与图标（可应用到桌面图标/快捷方式）、语言、数字顺序、
   存档条数、背景（渐变/纯色/自定义选色或上传图片/舒适暖色/明暗）、编号表情等。
 
-## 构建
+<h2>🔨 构建 Build</h2><p><em>English: Build instructions are below; an Android SDK is required.</em></p>
 
 需要 JDK 17 和安卓 SDK（build-tools 34.0.0、platform android-34）。
 设置好 `ANDROID_SDK_ROOT`（或 `ANDROID_HOME`）后运行：
@@ -63,7 +63,7 @@ javac -encoding UTF-8 -d /tmp/calc-test \
 java -cp /tmp/calc-test com.example.calculator.LogicTest
 ```
 
-## 说明
+<h2>📝 说明 Notes</h2><p><em>English: Notes on precision, display and usage are below.</em></p>
 
 - 包名已改为示例 `com.example.calculator`，发布自己的版本前请改成你自己的包名。
 - 公开源码包不含作者个人照片：默认背景是金黄色渐变占位图
@@ -71,21 +71,21 @@ java -cp /tmp/calc-test com.example.calculator.LogicTest
   把图片放到 `源码/res/drawable-nodpi/bg_rice.jpg` 并删除占位文件即可；
   应用内也可以在设置里上传任意图片作背景。
 
-## 隐私政策与免责声明
+<h2>🔒 隐私政策与免责声明 Privacy Policy & Disclaimer</h2><p><em>English: No data is collected; everything stays on your device. Use at your own risk, and modified versions are the modifier's responsibility. Please keep the MIT license.</em></p>
 
 - 本应用离线运行，不收集、不上传任何个人数据；历史记录、设置和上传的图片
   只保存在本机，卸载应用即删除。语音报数使用系统 TTS 服务；唯一权限 `MODIFY_AUDIO_SETTINGS` 只用于调节
   报数音量与扬声器外放，不能录音、不能监听通话。
 - 计算结果经双重核对，但仅供参考；重要金额请自行复核。
-  **支持用户自行反向/逆向修改本应用，但修改后出现的问题、数据丢失或计算错误
+  **欢迎大佬及用户自行反向/逆向修改本应用（Welcome to modify & improve / Contributions welcome），但修改后出现的问题、数据丢失或计算错误
   由用户自行负责，开发者不承担责任。**
 
-## 许可证
+<h2>📄 许可证 License</h2><p><em>English: MIT License — please keep the license and attribution.</em></p>
 
 MIT License，见 [LICENSE](LICENSE)（可自行更换）。
 
 
-## 🤖 安卓下载 Android
+## 📥 安卓下载 Android Download
 
 安卓 Android 用户：到本仓库 Releases 下载 计算器.apk 直接安装。
 
@@ -93,20 +93,20 @@ MIT License，见 [LICENSE](LICENSE)（可自行更换）。
 
 苹果 iPhone/iPad：苹果不允许像安卓那样直接装安装包，请用网页版，Safari 打开后分享→添加到主屏幕，当应用用。不要下载安卓 APK 到苹果设备。
 
-## 源码结构
+<h2>🗂️ 源码结构 Source Layout</h2><p><em>English: Main source files and what each one does are listed below.</em></p>
 
 - README.md、LICENSE、.gitignore、构建安装包.sh 在仓库根目录
 - 源码/AndroidManifest.xml、源码/java/com/example/calculator/（Java 源码）、源码/res/（drawable、mipmap-anydpi-v26、values 资源）
 - 自检/LogicTest.java
 
-## 构建
+<h2>🔨 构建 Build</h2><p><em>English: Build instructions are below; an Android SDK is required.</em></p>
 
 见根目录 构建安装包.sh。签名密钥与密码不要提交到仓库（见 .gitignore）。
 
-## 支持修改优化（MIT 开源）
+<h2>🤝 欢迎大佬修改优化（MIT 开源）Welcome to Modify & Improve / Contributions Welcome</h2><p><em>English: Contributions are welcome — feel free to fork, reverse-engineer, modify and improve. Please keep the MIT license and attribution.</em></p>
 
-本项目 MIT 开源，欢迎 Fork、修改、优化；请保留 LICENSE 协议。修改后版本由修改者自行负责（免责），原作者不对修改版的问题负责。
+本项目 MIT 开源，欢迎 Fork、修改、优化（Welcome to fork, modify & improve / Contributions welcome）；请保留 LICENSE 协议。修改后版本由修改者自行负责（免责），原作者不对修改版的问题负责。
 
-## 版本记录
+<h2>📝 版本记录 Changelog</h2><p><em>English: Version history is listed below.</em></p>
 
 - v3.5（2026-12-26）：当前版，Release 附件为安卓 计算器.apk。以后每版单独 Release 发布，旧版保留不删除，方便按时间找回原版。
