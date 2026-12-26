@@ -73,3 +73,30 @@ java -cp /tmp/calc-test com.example.calculator.LogicTest
 ## 许可证
 
 MIT License，见 [LICENSE](LICENSE)（可自行更换）。
+
+
+## 🤖 安卓下载 Android
+
+安卓 Android 用户：到本仓库 Releases 下载 计算器.apk 直接安装。
+
+## 🍎 苹果网页版 iPhone / iPad
+
+苹果 iPhone/iPad：苹果不允许像安卓那样直接装安装包，请用网页版，Safari 打开后分享→添加到主屏幕，当应用用。不要下载安卓 APK 到苹果设备。
+
+## 源码结构
+
+- README.md、LICENSE、.gitignore、构建安装包.sh 在仓库根目录
+- 源码/AndroidManifest.xml、源码/java/com/example/calculator/（Java 源码）、源码/res/（drawable、mipmap-anydpi-v26、values 资源）
+- 自检/LogicTest.java
+
+## 构建
+
+见根目录 构建安装包.sh。签名密钥与密码不要提交到仓库（见 .gitignore）。
+
+## 支持修改优化（MIT 开源）
+
+本项目 MIT 开源，欢迎 Fork、修改、优化；请保留 LICENSE 协议。修改后版本由修改者自行负责（免责），原作者不对修改版的问题负责。
+
+## 版本记录
+
+- v3.5（2026-12-26）：当前版，Release 附件为安卓 计算器.apk。以后每版单独 Release 发布，旧版保留不删除，方便按时间找回原版。
